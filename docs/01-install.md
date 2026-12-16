@@ -1,4 +1,7 @@
-# 01 · Install
+# Existing Claude plugin
+
+For the newer standalone prompts, loop workflow and code skills, [choose your edition](../README.md). Avoid installing two copies of the same skill.
+
 
 You need **one** of these. Pick the app you use most. It takes about two minutes.
 

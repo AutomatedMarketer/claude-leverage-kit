@@ -1,0 +1,26 @@
+Leverage Kit • Claude and Claude Code
+
+1. Using Claude
+Extract this ZIP. Open Prompts and copy the entire first text file into a new Claude conversation. Add the example below or your own task. The numbered prompts work separately. For a new conversation, supply only the relevant approved context again.
+
+2. Using Claude Code
+Use a new test project. If the original Leverage Kit plugin is already active, use a separate project without that plugin or choose the paste-in prompts. Copy the entire Claude Code/leverage-kit folder into .claude/skills/ so the file is .claude/skills/leverage-kit/SKILL.md. Keep any references beside the skill. If the destination exists, compare before merging. Start a new session and ask for Leverage Kit by name. Do not paste every prompt or upload the outer ZIP as a plugin.
+
+3. Prompt 01 handles the brief and model choice together. Prompt 02 is a shortcut for model choice alone. Loop Engineering is separate. Model reviews are optional and off by default.
+
+Try this with fictional data
+
+Rewrite only. Turn these notes into a 60-word opening for first-time hosts. Source: Saturday pickup starts at 9 am. No closing time is listed.
+
+Expect a brief, a model recommendation or a question about the available options, and a word-count check. Try 04 next to check a draft twice at most. Reject any invented closing time.
+
+Prompt index
+
+01  Prompt & Model Optimizer
+02  Model and effort
+03  Improve a difficult brief
+04  Loop Engineering
+05  Quota Maximizer
+
+Official Claude Code skill guide
+https://code.claude.com/docs/en/skills

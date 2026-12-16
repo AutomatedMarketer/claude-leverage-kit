@@ -1,0 +1,5 @@
+
+/Claude/** text eol=lf
+/ChatGPT/** text eol=lf
+/downloads/*.zip binary
+/package_editions.py text eol=lf
